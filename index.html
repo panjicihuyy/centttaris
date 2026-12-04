@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CENTTTARIS · Elektronik Pilihan</title>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/cart.css">
+<link rel="stylesheet" href="css/showcase.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<div id="bar"></div>
+<nav><div class="wrap"><a class="logo" href="#hero">CENTTTARIS</a>
+  <div class="links nav-hide"><a href="#tentang">Kenalan</a><a href="#produk">Katalog</a><a href="#kabar">Kabar</a></div>
+  <button class="btn" id="openCart" style="margin-left:auto">Keranjang (<span id="cnt">0</span>)</button><span id="pct">0%</span></div></nav>
+
+<header class="hero dots" id="hero"><div class="speed"></div>
+ <div class="wrap hero-in"><div>
+   <span class="sfx">ドーン!</span>
+   <h1 data-split>Gadget terbaik langsung dari gudang!</h1>
+   <p class="lead">Laptop, monitor, printer, dan aksesori pilihan. Stok jujur, harga jelas, siap dikirim.</p>
+   <a class="btn" href="#produk" data-go>Lihat Katalog</a> <a class="btn w" href="#tentang" data-go>Kenalan dulu</a></div>
+  <div class="pnl-grid"><div class="pnl p1 dots"><div><b>NEW!</b><br><span>Laptop kerja &amp; kuliah</span></div></div>
+   <div class="pnl p2"><div><b>STOK<br>JUJUR</b></div></div><div class="pnl p3"><div><b>KIRIM<br>CEPAT!</b></div></div></div></div></header>
+
+<section id="tentang"><div class="wrap"><h2 data-split>Kenalan dulu, yuk!</h2>
+ <div class="chap">
+  <div class="panel" data-in><div class="no">1</div><h3>Siapa kami?</h3><p>CENTTTARIS adalah perusahaan elektronik yang menjual laptop, monitor, printer, dan perangkat pendukung kerja untuk individu maupun kantor.</p></div>
+  <div class="panel" data-in><div class="no">2</div><h3>Gudang tertata</h3><p>Setiap barang tercatat masuk dan keluarnya. Stok yang tampil di toko adalah stok gudang yang sebenarnya, bukan janji kosong.</p></div>
+  <div class="panel" data-in><div class="no">3</div><h3>Pesan, kami kirim</h3><p>Pilih barang, isi data pengiriman, dan tim kami langsung memprosesnya. Status pesanan diperbarui oleh admin.</p></div>
+ </div></div></section>
+
+<section id="sorot" class="showcase"><div class="sc-stage"><div class="speed2"></div><p class="sfx sc-sfx">ガガーン!</p><div id="scSlides"></div><div class="sc-no"><b id="scNo">1</b> / <span id="scTot"></span></div><p class="sc-scroll">Scroll ↓</p></div></section>
+
+<section id="produk" class="dots"><div class="wrap"><h2 data-split>Katalog Pilihan</h2><div class="filters" id="filters"></div><div id="grid"></div></div></section>
+<section id="kabar"><div class="wrap"><h2 data-split>Kabar &amp; Promo</h2><div class="news" id="news"></div></div></section>
+<footer><div class="wrap"><span class="logo">CENTTTARIS</span><p style="margin-top:1rem">Elektronik pilihan · dikelola dengan gudang yang rapi.</p></div></footer>
+
+<div id="viewer"><div class="v-box"><button class="btn w v-x" id="vClose">Tutup ✕</button>
+ <div class="v-stage" id="vStage"><div class="v-card" id="vCard"><div class="v-shadow"></div><img id="vImg" alt=""><i class="v-glare"></i></div><p class="v-hint">Seret untuk memutar · gulir untuk zoom</p></div>
+ <div class="v-info"><span class="tag" id="vTag"></span><h3 id="vName"></h3><p id="vDesc"></p><div class="price" id="vPrice"></div><small id="vStock"></small><button class="btn" id="vBuy">+ Keranjang</button></div></div></div>
+
+<div id="veil"></div>
+<aside id="cart"><header><h3>Keranjang</h3><button class="btn w" id="closeCart" style="font-size:1rem">Tutup</button></header>
+ <div id="items"></div>
+ <form id="co"><div style="display:flex;justify-content:space-between"><b>Total</b><b class="price" id="total">Rp 0</b></div>
+  <input name="name" placeholder="Nama lengkap" required minlength="2"><input name="phone" placeholder="No. WhatsApp / HP" required minlength="6">
+  <textarea name="address" rows="2" placeholder="Alamat pengiriman" required minlength="5"></textarea><input name="note" placeholder="Catatan (opsional)">
+  <button class="btn" id="buy">Checkout</button></form></aside>
+<div id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.0/dist/umd/supabase.min.js"></script>
+<script src="config.js"></script>
+<script src="js/core.js"></script>
+<script src="js/data.js"></script>
+<script src="js/shop.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/showcase.js"></script>
+<script src="js/main.js"></script>
+</body></html>

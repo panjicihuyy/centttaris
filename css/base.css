@@ -1,0 +1,18 @@
+/* Dasar: variabel, tipografi, tombol, navbar, progres scroll */
+:root{--ink:#0b0b0b;--paper:#f6f2e7;--red:#e4002b;--yellow:#ffe14d}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:auto}
+body{font-family:'M PLUS Rounded 1c',system-ui,sans-serif;background:var(--paper);color:var(--ink);overflow-x:hidden;line-height:1.5}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3,.sfx,.logo,.btn,.chip{font-family:Bangers,Impact,sans-serif;letter-spacing:.04em;font-weight:400}
+.dots{background-image:radial-gradient(rgba(11,11,11,.22) 1.4px,transparent 1.6px);background-size:10px 10px}
+#bar{position:fixed;top:0;left:0;right:0;height:7px;background:var(--red);transform-origin:left;transform:scaleX(0);z-index:60;border-bottom:2px solid var(--ink)}
+nav{position:fixed;top:7px;left:0;right:0;z-index:50;background:var(--paper);border-bottom:4px solid var(--ink)}
+nav .wrap{display:flex;align-items:center;gap:1.2rem;height:62px}
+.logo{font-size:2rem;color:var(--ink);text-decoration:none;background:var(--yellow);padding:0 .6rem;border:3px solid var(--ink);transform:rotate(-2deg);box-shadow:3px 3px 0 var(--ink)}
+nav a.l{margin-left:auto;display:flex;gap:1.1rem}nav .links{display:flex;gap:1.1rem;margin-left:auto}
+nav .links a{font-family:Bangers;font-size:1.3rem;color:var(--ink);text-decoration:none;position:relative}
+nav .links a:hover{color:var(--red)}
+#pct{font-family:Bangers;font-size:1.1rem;border:3px solid var(--ink);border-radius:50%;width:48px;height:48px;display:grid;place-items:center;background:#fff}
+.btn{cursor:pointer;border:3px solid var(--ink);background:var(--red);color:#fff;font-size:1.35rem;padding:.35rem 1.2rem;transform:skewX(-6deg);box-shadow:5px 5px 0 var(--ink);transition:transform .15s,box-shadow .15s;text-decoration:none;display:inline-block}
+.btn:hover{transform:skewX(-6deg) translate(-2px,-3px);box-shadow:8px 8px 0 var(--ink)}.btn:active{transform:skewX(-6deg) translate(4px,4px);box-shadow:0 0 0 var(--ink)}
+.btn.w{background:#fff;color:var(--ink)}

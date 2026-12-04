@@ -1,0 +1,2 @@
+/* Tampilan layar kecil */
+@media(max-width:860px){.hero-in,.chap{grid-template-columns:1fr}.nav-hide{display:none}.pnl-grid{grid-template-rows:140px 140px}}
